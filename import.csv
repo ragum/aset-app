@@ -1,0 +1,11 @@
+kode_aset,nama_aset,kategori,lokasi,kondisi,nilai,tanggal_beli,masa_manfaat
+A001,Laptop HP Elitebook 840 G5,IT,Jakarta,Baik,12500000,2020-02-10,5
+A002,Proyektor Epson X05,Multimedia,Bandung,Lumayan,7800000,2019-07-18,4
+A003,Meja Kantor Direktur,Perabotan,Semarang,Baik,4200000,2021-03-12,6
+A004,Printer Epson L3110,IT,Yogyakarta,Baik,2500000,2022-06-01,3
+A005,AC Sharp 1/2 PK,Elektronik,Jakarta,Baik,3700000,2020-12-20,5
+A006,Kursi Kantor Ergonomis,Perabotan,Surabaya,Baik,1650000,2021-09-15,3
+A007,PC Rakitan i5 Gen 10,IT,Bandung,Baik,9700000,2023-01-05,4
+A008,Lemari Arsip Besi 3 Pintu,Perabotan,Semarang,Baik,2800000,2018-08-25,7
+A009,Router TP-Link TL-WR840N,Jaringan,Yogyakarta,Baik,350000,2020-11-30,4
+A010,Whiteboard Magnetik 120x90,Multimedia,Jakarta,Baik,900000,2019-05-20,5
